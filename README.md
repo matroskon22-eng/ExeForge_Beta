@@ -15,11 +15,6 @@
 ## Установка и запуск
 
 1. Скачайте **`Setup_ExeForge_Beta.exe`** или портативный **`ExeForge_Beta.exe`** из раздела [Releases](../../releases).
-2. Для запуска из исходного кода (`exeforge.py`) требуется Python 3.10–3.12 и библиотека `Pillow`:
-   ```bash
-   pip install pillow pyinstaller
-   python exeforge.py
-   ```
 
 ## Автор
 Разработано **agghop**.
